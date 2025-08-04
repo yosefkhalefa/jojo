@@ -1,0 +1,171 @@
+.section1{
+    width: 90%;
+    margin-left: 40px;
+}
+.img1 img{
+    width: 100%;
+    margin-top: 10px;
+}
+.content1 .same1{
+    text-align: center;
+}
+.img1{
+    float: left;
+    width: 40%;
+}
+.content1{
+    float: right;
+    width: 40%;
+    margin-right: 100px;
+    margin-top: 80px;
+    font-size: 18px;
+}
+.fix1{
+    clear: both;
+}
+.content1 ul li{
+    line-height: 30px;
+}
+/*section 1 ended*/
+
+.section2{
+    width: 90%;
+    margin-left: 40px;
+
+}
+
+
+.section2 .content2{
+    text-align: center;
+    width: 45%;
+    float: left;
+    font-size: 18px;
+    margin-left: 70px;
+    margin-top: 70px;
+}
+.img2{
+    width: 40%;
+    float: right;
+}
+.img2 img{
+    width: 100%;
+}
+.fix2{
+    clear: both;
+}
+/*section 2 ended*/
+.htext{
+    text-align: center ;
+}
+.section3{
+    width: 100%;
+}
+
+.img31{
+    width: 30%;
+        margin-left: 40px;
+
+}
+
+.img32{
+    width: 30%;
+    margin-left: 40px;
+}
+
+.img33{
+    width: 30%;
+    margin-left: 40px;
+    
+}
+
+.img31 img{
+    width: 100%;
+}
+
+.img32 img{
+    width: 100%;
+}
+
+.img33 img{
+    width: 100%;
+}
+
+
+.same2{
+    text-align: center;
+}
+
+
+
+.img31{
+    float: left;
+}
+.img32{
+    float: left;
+}
+.img33{
+    float: left;
+}
+
+
+
+
+
+
+
+.fix3{
+    clear: both;
+}
+.nav{
+    width: 100%;
+    height: 670px;
+    background-image: url(../sweet-pastry-assortment-with-copy-space.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.img4 img{
+    width: 200px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.links ul li{
+    float: right;
+    margin-right: 15px;
+    text-decoration: none;  
+    list-style: none;
+    font-size: 16px;
+}
+.links a{
+        text-decoration: none;  
+        color: black;
+        
+}
+.links{
+    float: right;
+}
+.img4{
+    float: left;
+    height: 190px;
+}
+.fix4{
+    clear: both;
+}
+.same4{
+    text-align: center;
+    color: black;
+}
+.bton1{
+    border-color: transparent;
+    padding: 20px 20px;
+    border-radius: 5px;
+    background-color: rgb(194, 216, 95);
+}
+.bton2{
+    border-color: white;
+    background-color: transparent;
+    padding: 20px 20px;
+    border-radius: 5px;
+}
+.bton1{
+    margin-left: 39%;
+}
